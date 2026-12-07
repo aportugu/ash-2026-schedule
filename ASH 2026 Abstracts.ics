@@ -1043,4 +1043,20 @@ TRANSP:OPAQUE
 CATEGORIES:RECOMMENDED,ORAL
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:ash2026-fred-hutch-reception-20261212@aportugu.local
+DTSTAMP:20261207T172409Z
+DTSTART;TZID=America/Chicago:20261212T183000
+DTEND;TZID=America/Chicago:20261212T220000
+SUMMARY:Fred Hutch ASH Reception
+LOCATION:Grand Isle Restaurant\, New Orleans
+DESCRIPTION:Fred Hutch-sponsored ASH reception. An evening of food\, drinks
+  and conversation.\nRSVP deadline: December 7.\nOverlaps coauthored poster
+ s from 6:30-7:30 PM CST.\nSource: December 1 invitation; verified December
+  7\, 2026.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:SOCIAL,RECEPTION
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR
