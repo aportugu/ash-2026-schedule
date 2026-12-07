@@ -1059,4 +1059,21 @@ TRANSP:OPAQUE
 CATEGORIES:SOCIAL,RECEPTION
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:ash2026-blue-nile-kermit-20261211@aportugu.local
+DTSTAMP:20261207T174952Z
+DTSTART;TZID=America/Chicago:20261211T220000
+DTEND;TZID=America/Chicago:20261212T001500
+SUMMARY:Kermit Ruffins & The BBQ Swingers - Blue Nile
+LOCATION:Blue Nile\, 532 Frenchmen Street\, New Orleans\, LA 70116
+DESCRIPTION:Doors open Friday at 9 PM CST.\nShow: Friday December 11 at 10 
+ PM through Saturday December 12 at 12:15 AM CST.\nAges 21+\; valid ID requ
+ ired.
+URL:https://www.showpass.com/kermit-ruffins-the-bbq-swinger-26-12-11-22-563
+ 8/seating/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:SOCIAL,LIVE MUSIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR
