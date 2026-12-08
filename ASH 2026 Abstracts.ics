@@ -1076,4 +1076,25 @@ TRANSP:OPAQUE
 CATEGORIES:SOCIAL,LIVE MUSIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:ash2026-bmt-ctn-ai-20261213@aportugu.local
+DTSTAMP:20261208T033717Z
+DTSTART;TZID=America/Chicago:20261213T150000
+DTEND;TZID=America/Chicago:20261213T153000
+SUMMARY:BMT CTN AI Task Force Meeting at ASH
+LOCATION:Hall D Collaboration Room 4\, ASH Central\, Ernest N. Morial Conve
+ ntion Center\, 900 Convention Center Boulevard\, New Orleans
+DESCRIPTION:Discuss AI initiatives and research collaboration within the BM
+ T CTN.\nMeeting: 3-3:30 PM CST. Room reserved 3-3:45 PM CST. Reservation #
+ 30988.\nASH Central is in Hall D\, between Halls C and E. Look for Collabo
+ ration Room 4. Seats up to 10 and includes a monitor.\nOfficial first-floo
+ r map: https://eppro02.ativ.me/doc/clients/ASH/ASH26/event_images/mccnoflo
+ ors02.png
+URL:https://eppro02.ativ.me/doc/clients/ASH/ASH26/event_images/mccnofloors0
+ 2.png
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:MEETING
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

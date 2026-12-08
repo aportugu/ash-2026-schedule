@@ -30,3 +30,7 @@ Ten orals verified against the official ASH program, selected using Costa, Treha
 Nine recommended talks are planned live and marked busy. #116 BMS-986453 overlaps #110 ramantamig and is a free later-viewing alternative at its original scheduled time; recording availability is not guaranteed. #426 MonumenTAL-6 takes priority over #420, which retains its existing free calendar entry and gains a site/CSV conflict note. Existing #643 and #845 are highlighted without duplicate calendar events. Optional #266 mRNA-2808 is noted in the priority section but has no added calendar event. COMMANDER is excluded because it is a poster.
 
 The CSV retains its existing columns and adds priority, attendance_plan, recommendation_rationale, and recommendation_sources. Existing row identifiers remain stable; ten new rows use ASH program IDs. All existing calendar events and UIDs are preserved; ten new events use stable program-ID UIDs. No reminders are added. Dates, times, and rooms reflect the November 25 program snapshot.
+
+## BMT CTN AI Task Force — December 7, 2026
+
+Confirmed meeting: Sunday, December 13, 3–3:30 PM CST, Hall D Collaboration Room 4 within ASH Central. Room reserved 3–3:45 PM, reservation #30988. The schedule and downloads include the meeting, directions, and official first-floor map. The calendar event is busy with no reminder. The site now contains 45 calendar events and 46 CSV records, including one unresolved abstract without a calendar event.
