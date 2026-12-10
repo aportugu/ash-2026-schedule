@@ -1060,6 +1060,79 @@ CATEGORIES:SOCIAL,RECEPTION
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:ash2026-friday-shadman-20261211@aportugu.local
+DTSTAMP:20261210T014815Z
+DTSTART;TZID=America/Chicago:20261211T073000
+DTEND;TZID=America/Chicago:20261211T093000
+SUMMARY:Mazyar Shadman — Consensus or Controversy? Documenting and Discus
+ sing Investigators’ Approaches to the Management of Chronic Lymphocytic
+  Leukemia
+LOCATION:Sheraton\, Napoleon Ballroom CD
+DESCRIPTION:Speaker: Mazyar Shadman\, MD\, MPH\nSession: Friday Satellite S
+ ymposium\nCase-based panel on CLL management.
+URL:https://researchtopractice.com/event/consensus-or-controversy-documenti
+ ng-and-discussing-investigators-approaches-to-the-management-of-chronic-ly
+ mphocytic-leukemia/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FRIDAY SATELLITE SYMPOSIUM
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ash2026-friday-banerjee-20261211@aportugu.local
+DTSTAMP:20261210T014815Z
+DTSTART;TZID=America/Chicago:20261211T110000
+DTEND;TZID=America/Chicago:20261211T130000
+SUMMARY:Rahul Banerjee — Medical Crossfire®: Translating Evolving Standa
+ rds of Care in Newly Diagnosed Multiple Myeloma Into Individualized Treatm
+ ent Strategies
+LOCATION:Ernest N. Morial Convention Center\, rooms 393–396
+DESCRIPTION:Speaker: Rahul Banerjee\, MD\nSession: Friday Satellite Symposi
+ um\nFrontline quadruplets\, MRD-guided decisions\, and emerging therapies.
+URL:https://registration.gotoper.com/annual-hematology-meeting-preceding-th
+ e-68th-ash-annual-meeting-and-exposition/agenda/session/1956093
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FRIDAY SATELLITE SYMPOSIUM
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ash2026-friday-dima-20261211@aportugu.local
+DTSTAMP:20261210T014815Z
+DTSTART;TZID=America/Chicago:20261211T150500
+DTEND;TZID=America/Chicago:20261211T152500
+SUMMARY:Danai Dima — CAR-T Cell Therapy for Myeloma
+LOCATION:Ernest N. Morial Convention Center\, rooms 343–345
+DESCRIPTION:Speaker: Danai Dima\, MD\nSession: Immune Therapy for Myeloma:
+  From CAR T and T-Cell Engagers to Community Care\nIndividual talk within
+  the 3–6 PM Friday Satellite Symposium. In person only.
+URL:https://www.roswellpark.org/education/professional-training/continuing-
+ medical-education/immune-therapy-myeloma-car-t-t-cell#agenda
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FRIDAY SATELLITE SYMPOSIUM
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ash2026-friday-orlowski-20261211@aportugu.local
+DTSTAMP:20261210T014815Z
+DTSTART;TZID=America/Chicago:20261211T154500
+DTEND;TZID=America/Chicago:20261211T162500
+SUMMARY:Robert Orlowski — Novel Metabolic Dependencies as Therapeutic Tar
+ gets in Multiple Myeloma
+LOCATION:Ernest N. Morial Convention Center\, rooms 275–277
+DESCRIPTION:Speaker: Robert Orlowski\, MD\, PhD\nSession: Scientific Worksh
+ op on Mitochondria and Metabolism in Blood Cancer – From Discovery to Pa
+ tients\nCalendar hold covers the full Translational Research workshop bloc
+ k. ASH lists the talk within the block without an individual start time.
+URL:https://onlineprogram.hematology.org/am26/FridayScientificWorkshops.htm
+ l
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:SCIENTIFIC WORKSHOP
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:ash2026-blue-nile-kermit-20261211@aportugu.local
 DTSTAMP:20261207T174952Z
 DTSTART;TZID=America/Chicago:20261211T220000
