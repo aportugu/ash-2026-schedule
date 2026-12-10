@@ -51,6 +51,23 @@ CATEGORIES:COAUTHORED,ORAL
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:ash2026-program-686368@aportugu.local
+DTSTAMP:20261210T015249Z
+DTSTART;TZID=America/Chicago:20261212T160000
+DTEND;TZID=America/Chicago:20261212T173000
+SUMMARY:ASH #418 TALisman — Rahul Banerjee (session window)
+DESCRIPTION:ASH lists the 4:00–5:30 PM session window. The individual tal
+ k time is unverified. This window overlaps planned talks #421\, #424\, and
+  #426 in La Nouvelle C.\nASH session: https://onlineprogram.hematology.org
+ /session-details.aspx?sid=118896
+LOCATION:MCCNO - La Nouvelle A-B
+URL:https://onlineprogram.hematology.org/paper-details.aspx?pid=686368
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:ORAL
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:ash2026-abs26-11268@aportugu.local
 DTSTAMP:20261105T180012Z
 DTSTART;TZID=America/Chicago:20261212T171500
@@ -479,7 +496,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ash2026-abs26-7367@aportugu.local
-DTSTAMP:20261105T180012Z
+DTSTAMP:20261210T015249Z
 DTSTART;TZID=America/Chicago:20261214T104500
 DTEND;TZID=America/Chicago:20261214T110000
 SUMMARY:ASH #842 Oral: Favorable outcomes following ciltacabtagene autoleuc
@@ -497,9 +514,9 @@ LOCATION:MCCNO - La Nouvelle C\, Ernest N. Morial Convention Center\, New O
  rleans\, Louisiana
 URL:https://onlineprogram.hematology.org/paper-details.aspx?pid=683900
 STATUS:CONFIRMED
-TRANSP:TRANSPARENT
+TRANSP:OPAQUE
 CATEGORIES:COAUTHORED,ORAL
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:ash2026-abs26-5577@aportugu.local
